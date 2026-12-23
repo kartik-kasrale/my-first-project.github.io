@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kartik Kasrale | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 10%;
+      border-bottom: 1px solid #263247;
+      position: sticky;
+      top: 0;
+      background: #0b1120;
+    }
+
+    nav h2 { color: #38bdf8; }
+
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    section {
+      padding: 75px 10%;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 7vw, 65px);
+      line-height: 1.2;
+      margin: 15px 0;
+    }
+
+    .hero h1 span { color: #38bdf8; }
+
+    .hero p {
+      color: #94a3b8;
+      max-width: 600px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 25px;
+      background: #38bdf8;
+      color: #0b1120;
+      text-decoration: none;
+      border-radius: 7px;
+      font-weight: bold;
+    }
+
+    h2.section-title {
+      font-size: 30px;
+      margin-bottom: 25px;
+      color: #38bdf8;
+    }
+
+    .skills, .projects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .skill, .project {
+      background: #172238;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #263247;
+    }
+
+    .skill { padding: 12px 20px; }
+
+    .project {
+      flex: 1 1 250px;
+    }
+
+    .project p {
+      color: #94a3b8;
+      margin: 10px 0;
+    }
+
+    .project a, .contact a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #263247;
+      color: #94a3b8;
+    }
+
+    @media(max-width: 600px) {
+      nav { padding: 18px 5%; }
+      nav a { margin-left: 8px; font-size: 13px; }
+      section { padding: 55px 7%; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <h2>Kartik.</h2>
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <p>HELLO, I'M</p>
+    <h1>Kartik <span>Kasrale</span></h1>
+    <h3>Student | Aspiring Developer</h3>
+    <p>
+      I am passionate about technology, programming
+      and building creative digital experiences.
+      Welcome to my portfolio!
+    </p>
+    <div>
+      <a href="#projects" class="btn">Explore My Work</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      Hi! I'm Kartik Kasrale. I enjoy learning new
+      technologies, solving problems and creating
+      projects. I am continuously improving my
+      development skills and exploring new ideas.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Python</div>
+      <div class="skill">Git & GitHub</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects">
+
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>My personal portfolio built using HTML and CSS.</p>
+        <a href="https://github.com/">GitHub →</a>
+      </div>
+
+      <div class="project">
+        <h3>Project Two</h3>
+        <p>Add your project description here.</p>
+        <a href="https://github.com/">GitHub →</a>
+      </div>
+
+      <div class="project">
+        <h3>Project Three</h3>
+        <p>Add another project you have created.</p>
+        <a href="https://github.com/">GitHub →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>Let's connect and build something amazing!</p>
+    <p>Email: <a href="mailto:yourmail@example.com">
+      yourmail@example.com</a></p>
+    <p>GitHub: <a href="https://github.com/kartikkasrale">
+      github.com/kartikkasrale</a></p>
+  </section>
+
+  <footer>
+    © 2026 Kartik Kasrale. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
